@@ -1,0 +1,9 @@
+{
+  "name": "git-guard-hooks",
+  "version": "0.1.0",
+  "description": "Three hooks for the git mistakes that lose work: a credential about to be committed, a bare force-push, --no-verify, and a written file that will break a parser.",
+  "author": {
+    "name": "Omar Elshamy"
+  },
+  "keywords": ["hooks", "git", "secrets", "guard-rails", "safety"]
+}

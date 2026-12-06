@@ -1,0 +1,14 @@
+{
+  "name": "git-guard-hooks",
+  "description": "Hooks that stop the git mistakes that lose work.",
+  "owner": {
+    "name": "Omar Elshamy"
+  },
+  "plugins": [
+    {
+      "name": "git-guard-hooks",
+      "source": "./plugins/git-guard-hooks",
+      "description": "Block a commit that carries a credential, block a bare force-push or --no-verify, and flag a written file that will break a parser."
+    }
+  ]
+}
